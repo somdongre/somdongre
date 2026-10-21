@@ -16,7 +16,7 @@
 
 ###
 
-<p align="left">🚀 Skills & Interests<br>Python Programming<br>Android Development<br>Problem Solving<br><br><br><br>🌱 Currently Learning<br>Python fundamentals<br>Data Structures & Algorithms<br></p>
+<p align="left">🚀 Skills & Interests<br>Python Programming<br><br><br>🌱 Currently Learning<br>Python fundamentals<br>Data Structures & Algorithms<br></p>
 
 ###
 
